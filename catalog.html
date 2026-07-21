@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Catalog | MomPharmacy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="/" class="logo">
+            <img src="https://landing-page-images10.s3.ap-south-1.amazonaws.com/public/Home/appicon.png" alt="MomPharmacy Logo">
+            Mom<span>Pharmacy</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/catalog">Medicines</a></li>
+            <li><a href="#" id="services-nav-link">Services</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="/cart" class="btn btn-secondary btn-sm" id="cart-btn">Cart (0)</a>
+        </div>
+    </nav>
+
+        <div style="display: flex; gap: 1rem; align-items: center; margin-bottom: 2rem; flex-wrap: wrap;">
+            <h1 style="flex: 1; min-width: 300px;">Our Premium Collection</h1>
+            <input type="text" id="search-medicine" placeholder="Search medicines..." style="padding: 0.5rem 1rem; border-radius: 0.5rem; border: 1px solid #ddd; width: 250px;">
+            <div class="filters">
+                <select id="filter-category" style="padding: 0.5rem; border-radius: 0.5rem; border: 1px solid #ddd;">
+                    <option value="all">All Categories</option>
+                    <option value="Supplements">Supplements</option>
+                    <option value="Brain Health">Brain Health</option>
+                    <option value="Heart Health">Heart Health</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="grid" id="featured-grid">
+            <!-- Reuse JS loader -->
+        </div>
+        
+        <div class="legal-info" style="margin-top: 4rem; padding: 2rem; background: #fff; border-radius: 1rem; border-left: 4px solid var(--accent);">
+            <p><strong>Disclaimer:</strong> All medicines listed here are for educational representation. Prescription medicines marked with a warning require a valid prescription upload at checkout. Always consult a healthcare professional before use.</p>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+    <!-- Services Modal -->
+    <div class="modal-overlay" id="services-modal-overlay">
+        <div class="services-modal">
+            <button class="close-modal" id="close-services-modal">&times;</button>
+            <h2>Healthcare Services</h2>
+            <p class="subtitle">Professional pharmacist-led clinical support.</p>
+            <ul class="modal-services-list">
+                <li><i class="fas fa-user-md"></i> Advice from a pharmacist</li>
+                <li><i class="fas fa-capsules"></i> Treatment from a pharmacist</li>
+                <li><i class="fas fa-trash-restore"></i> Disposing of old medicines safely</li>
+                <li><i class="fas fa-notes-medical"></i> Help with new medicines</li>
+                <li><i class="fas fa-pills"></i> Contraceptive support (OTC)</li>
+                <li><i class="fas fa-heartbeat"></i> Free blood pressure checks</li>
+                <li><i class="fas fa-ambulance"></i> Emergency contraception support</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

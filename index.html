@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MomPharmacy | Premium Medicine & Wellness</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="/" class="logo">
+            <img src="https://landing-page-images10.s3.ap-south-1.amazonaws.com/public/Home/appicon.png" alt="MomPharmacy Logo">
+            Mom<span>Pharmacy</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/catalog">Medicines</a></li>
+            <li><a href="#" id="services-nav-link">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="/cart" class="btn btn-secondary btn-sm" id="cart-btn">Cart (0)</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1>Mom Pharmacy Premium Healthcare, Delivered with Precision</h1>
+            <p>Experience the future of wellness with our curated selection of high-performance medicines and organic supplements.</p>
+            <div class="hero-btns">
+                <a href="/catalog" class="btn btn-secondary">Shop Collection</a>
+                <a href="#ai-assistant" class="btn" style="background: transparent; border: 2px solid white; margin-left: 1rem;">Talk to AI</a>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="featured">
+            <center><h2>Featured Essentials</h2></center>
+            <div class="grid" id="featured-grid">
+                <!-- Data will be loaded via JS -->
+            </div>
+        </section>
+
+        <!-- Removed services-section from here as it's now in the top-left widget -->
+
+        <section id="about" style="padding: 6rem 5%; background: var(--white); border-top: 1px solid #e2e8f0;">
+            <div style="max-width: 1000px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">Authentic Care, Premium Speed</h2>
+                    <p style="font-size: 1.1rem; color: var(--text); max-width: 700px; margin: 0 auto; opacity: 0.8;">
+                        MomPharmacy is more than just an online pharmacy. We are a technology-driven healthcare partner dedicated to your well-being.
+                    </p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+                    <div class="about-card" style="padding: 2rem; background: var(--bg); border-radius: 1rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Our Mission</h3>
+                        <p style="font-size: 0.95rem; line-height: 1.6;">Our platform is a premium online medicine service designed to provide users with easy access to high-quality healthcare products. We focus on delivering authentic medicines, ensuring safety, reliability, and convenience through a user-friendly digital experience.</p>
+                    </div>
+                    <div class="about-card" style="padding: 2rem; background: var(--bg); border-radius: 1rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Quality & Safety</h3>
+                        <p style="font-size: 0.95rem; line-height: 1.6;">Every product in our catalog undergoes rigorous quality checks. With integrated smart features like prescription upload, we ensure that every purchase is responsible and clinically validated by registered health professionals.</p>
+                    </div>
+                    <div class="about-card" style="padding: 2rem; background: var(--bg); border-radius: 1rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Smart Technology</h3>
+                        <p style="font-size: 0.95rem; line-height: 1.6;">Using advanced NLP and AI assistance, we simplify the process of finding and purchasing medicines. Our "Smart Health Assistant" aims to promote responsible healthcare practices through intelligent, personalized guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="padding: 6rem 5%; background: #f1f5f9;">
+            <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+                <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">Connect with MomPharmacy</h2>
+                <p style="margin-bottom: 3rem; opacity: 0.8;">Our dedicated team is here to assist you with any healthcare inquiries.</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow);">
+                        <i class="fas fa-phone-alt" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 0.5rem;">Call Us</h3>
+                        <p style="font-weight: 600; color: var(--primary);">+91 xxxxx xxxxx</p>
+                    </div>
+                    <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow);">
+                        <i class="fas fa-envelope" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 0.5rem;">Email Us</h3>
+                        <p style="font-weight: 600; color: var(--primary);">hr@mompharmacy.com</p>
+                    </div>
+                    <a href="https://www.google.com/maps/dir//100+Feet+Rd,+opp.+biryani+times,+VIP+Hills,+Silicon+Valley,+Madhapur,+Hyderabad,+Telangana+500018/@17.4519544,78.305461,12z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x3bcb9131505f2853:0x5ccb39dd3ced4024!2m2!1d78.3878628!2d17.4519714?entry=ttu&g_ep=EgoyMDI1MDgxOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" style="text-decoration: none; color: inherit;">
+                        <div style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow); height: 100%;">
+                            <i class="fas fa-map-marker-alt" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                            <h3 style="margin-bottom: 0.5rem;">Visit Us</h3>
+                            <p style="font-weight: 600; color: var(--primary);">Madhapur, Hyderabad</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <div class="chatbot-header">
+            <span>✨ Smart Health Assistant</span>
+            <button id="close-chat" style="background:none; border:none; color:white; cursor:pointer;">&times;</button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="msg msg-ai">Hello! I'm your AI health assistant. How can I help you today?</div>
+        </div>
+        <form class="chat-input" id="chat-form">
+            <input type="text" id="chat-input" placeholder="Describe symptoms or ask about meds...">
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <footer style="background: var(--primary); color: var(--white); padding: 4rem 5%; text-align: center;">
+        <a href="/" class="logo" style="margin: 0 auto 2rem; justify-content: center;">
+            <img src="https://landing-page-images10.s3.ap-south-1.amazonaws.com/public/Home/appicon.png" alt="MomPharmacy Logo">
+            Mom<span>Pharmacy</span>
+        </a>
+        <p style="opacity: 0.8; max-width: 600px; margin: 0 auto 2rem;">Providing high-quality healthcare products with safety, reliability, and convenience.</p>
+        <div style="font-size: 0.9rem; opacity: 0.6;">
+            &copy; 2026 MomPharmacy. Always consult a healthcare professional before use.
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+
+    <!-- Services Modal -->
+    <div class="modal-overlay" id="services-modal-overlay">
+        <div class="services-modal">
+            <button class="close-modal" id="close-services-modal">&times;</button>
+            <h2>Healthcare Services</h2>
+            <p class="subtitle">Professional pharmacist-led clinical support.</p>
+            <ul class="modal-services-list">
+                <li><i class="fas fa-user-md"></i> Advice from a pharmacist</li>
+                <li><i class="fas fa-capsules"></i> Treatment from a pharmacist</li>
+                <li><i class="fas fa-trash-restore"></i> Disposing of old medicines safely</li>
+                <li><i class="fas fa-notes-medical"></i> Help with new medicines</li>
+                <li><i class="fas fa-pills"></i> Contraceptive support (OTC)</li>
+                <li><i class="fas fa-heartbeat"></i> Free blood pressure checks</li>
+                <li><i class="fas fa-ambulance"></i> Emergency contraception support</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
